@@ -1,0 +1,114 @@
+/* ── Game only styles ── */
+html, body {
+  width: 100%;
+  height: auto;
+  min-height: 100%;
+}
+
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+#granny {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  image-rendering: pixelated;
+  z-index: 75;
+  cursor: default;
+}
+
+.overlay {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 24px 32px;
+  border-radius: 12px;
+  text-align: center;
+  font-family: monospace;
+  z-index: 100;
+  min-width: 260px;
+}
+.overlay h2 { margin-bottom: 12px; }
+.overlay input {
+  padding: 8px;
+  margin: 12px 0;
+  width: 100%;
+  border-radius: 6px;
+  border: none;
+  font-family: monospace;
+}
+.overlay button {
+  padding: 8px 20px;
+  border-radius: 6px;
+  border: none;
+  background: gold;
+  cursor: pointer;
+  font-family: monospace;
+  font-weight: bold;
+}
+.overlay ol {
+  text-align: left;
+  margin: 12px 0;
+  padding-left: 24px;
+}
+.overlay .hint {
+  margin-top: 12px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.game-top-hud {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 1000;
+  display: flex;
+  gap: 10px;
+}
+
+.tiny-pixel-btn {
+  background: #000;
+  color: #fff;
+  border: 4px solid #fff;
+  font-family: monospace;
+  font-size: 24px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  image-rendering: pixelated;
+  padding: 0;
+  box-shadow: 4px 4px 0 #000;
+}
+.tiny-pixel-btn:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
+
+.pixel-input {
+  background: #000;
+  color: #0f0;
+  border: 2px solid #555;
+  outline: none;
+}
+
+.pixel-overlay {
+  border: 4px solid #fff;
+  border-radius: 0;
+  box-shadow: 8px 8px 0 rgba(0,0,0,0.5);
+  background: #111;
+}
+
+.pointer-none {
+  pointer-events: none;
+}
